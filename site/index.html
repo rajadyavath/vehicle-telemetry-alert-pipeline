@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fleet Telemetry Replay</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head><body><main>
+<header><p class="kicker">VEHICLE DATA ENGINEERING / SYNTHETIC REPLAY</p><h1>Fleet Telemetry Replay</h1><p>A controlled comparison of sustained high coolant, a brief spike, and high readings with the engine off.</p></header>
+<div class="cards" id="stats"></div>
+<section><div class="bar"><h2>Event-time trace</h2><label>Vehicle <select id="vehicle"></select></label></div>
+<p id="status" role="status">Loading the generated snapshot…</p><div id="chart"></div>
+<div class="scroll"><table><thead><tr><th>UTC time</th><th>Coolant °C</th><th>RPM</th><th>Alert</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section><h2>Why did it alert?</h2><p>Three consecutive readings at or above 110 °C while running at 800 RPM or more. A gap over 45 seconds breaks the sequence. Cooling below 105 °C re-arms the alert.</p><p>These are illustrative thresholds, not repair advice or calibrated safety limits. The site shows a saved Python replay, not a live feed or a cloud deployment.</p><a href="snapshot.json">Download replay output</a></section>
+</main></body></html>

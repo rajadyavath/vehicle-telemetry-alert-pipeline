@@ -1,0 +1,136 @@
+{
+  "accepted": 17,
+  "alerts": [
+    {
+      "coolant_c": 113,
+      "event_id": "Fleet-A-45",
+      "rule": "sustained_high_coolant",
+      "ts": "2026-06-08T10:00:45Z",
+      "vehicle": "Fleet-A"
+    }
+  ],
+  "conflict": 1,
+  "duplicate": 1,
+  "events": [
+    {
+      "coolant_c": 91,
+      "event_id": "Fleet-A-00",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:00:00Z",
+      "vehicle": "Fleet-A"
+    },
+    {
+      "coolant_c": 94,
+      "event_id": "Fleet-B-00",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:00:00Z",
+      "vehicle": "Fleet-B"
+    },
+    {
+      "coolant_c": 115,
+      "event_id": "Fleet-C-00",
+      "rpm": 0,
+      "ts": "2026-06-08T10:00:00Z",
+      "vehicle": "Fleet-C"
+    },
+    {
+      "coolant_c": 111,
+      "event_id": "Fleet-A-15",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:00:15Z",
+      "vehicle": "Fleet-A"
+    },
+    {
+      "coolant_c": 95,
+      "event_id": "Fleet-B-15",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:00:15Z",
+      "vehicle": "Fleet-B"
+    },
+    {
+      "coolant_c": 115,
+      "event_id": "Fleet-C-15",
+      "rpm": 0,
+      "ts": "2026-06-08T10:00:15Z",
+      "vehicle": "Fleet-C"
+    },
+    {
+      "coolant_c": 112,
+      "event_id": "Fleet-A-30",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:00:30Z",
+      "vehicle": "Fleet-A"
+    },
+    {
+      "coolant_c": 115,
+      "event_id": "Fleet-B-30",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:00:30Z",
+      "vehicle": "Fleet-B"
+    },
+    {
+      "coolant_c": 115,
+      "event_id": "Fleet-C-30",
+      "rpm": 0,
+      "ts": "2026-06-08T10:00:30Z",
+      "vehicle": "Fleet-C"
+    },
+    {
+      "coolant_c": 113,
+      "event_id": "Fleet-A-45",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:00:45Z",
+      "vehicle": "Fleet-A"
+    },
+    {
+      "coolant_c": 98,
+      "event_id": "Fleet-B-45",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:00:45Z",
+      "vehicle": "Fleet-B"
+    },
+    {
+      "coolant_c": 115,
+      "event_id": "Fleet-A-60",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:01:00Z",
+      "vehicle": "Fleet-A"
+    },
+    {
+      "coolant_c": 99,
+      "event_id": "Fleet-B-60",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:01:00Z",
+      "vehicle": "Fleet-B"
+    },
+    {
+      "coolant_c": 102,
+      "event_id": "Fleet-A-75",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:01:15Z",
+      "vehicle": "Fleet-A"
+    },
+    {
+      "coolant_c": 97,
+      "event_id": "Fleet-B-75",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:01:15Z",
+      "vehicle": "Fleet-B"
+    },
+    {
+      "coolant_c": 96,
+      "event_id": "Fleet-A-90",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:01:30Z",
+      "vehicle": "Fleet-A"
+    },
+    {
+      "coolant_c": 95,
+      "event_id": "Fleet-B-90",
+      "rpm": 1800,
+      "ts": "2026-06-08T10:01:30Z",
+      "vehicle": "Fleet-B"
+    }
+  ],
+  "rejected": 1
+}
