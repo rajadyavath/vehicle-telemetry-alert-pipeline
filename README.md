@@ -5,6 +5,8 @@ and engine-speed observations, validate the records, and explain which ones woul
 trigger a sustained-temperature alert. No cloud account, dependencies, credentials,
 paid services, sensors, or actual vehicle data are required.
 
+[Open the public replay](https://rajadyavath.github.io/vehicle-telemetry-alert-pipeline/) · [Architecture](#architecture)
+
 ## Run it
 
 Use Python 3.11 or later from the repository root:
@@ -20,7 +22,7 @@ Open http://127.0.0.1:8000 and switch between vehicles. For custom input, pass
 contains an event ID, vehicle identifier, offset-aware ISO timestamp, coolant in
 degrees Celsius, and engine RPM; the field names are in `telemetry.py`.
 
-## How it works
+## Architecture
 
 ```mermaid
 flowchart LR
@@ -47,6 +49,12 @@ isolated hot spike and high sensor readings while the engine is off do not alert
 one conflicting repeat, and one alert (Fleet-A, 10:00:45 UTC). The six local tests
 cover the golden replay, time-zone normalization, validation, simultaneous
 readings and gaps, recovery, and malformed input.
+
+## Verified replay evidence
+
+![Fleet-A coolant trace and the alert generated at 10:00:45 UTC](docs/replay-evidence.svg)
+
+The chart plots Fleet-A readings from a regenerated fixture, not live sensor readings or a dashboard mock-up. The third qualifying reading triggered the alert; the single hot sample and engine-off samples did not. The public dashboard reads saved JSON and does not accept live event uploads.
 
 ### Boundaries and a possible AWS mapping
 
